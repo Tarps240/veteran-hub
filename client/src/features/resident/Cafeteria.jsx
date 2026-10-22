@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, UtensilsCrossed } from "lucide-react";
-import { weeklyMenu } from "../data/weeklyMenu";
+import { weeklyMenu } from "../../data/weeklyMenu";
 
 const dayNames = [
   "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"  

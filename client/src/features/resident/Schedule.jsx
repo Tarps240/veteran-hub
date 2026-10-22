@@ -1,5 +1,5 @@
 import { Clock3, MapPin, ClipboardCheck } from "lucide-react";
-import { rollCalls, meals } from "../data/facility";
+import { rollCalls, meals } from "../../data/facility";
 
 export default function Schedule() {
   return (

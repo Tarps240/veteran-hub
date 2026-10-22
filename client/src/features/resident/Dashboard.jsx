@@ -11,7 +11,7 @@ import {
     meals,
     rollCalls,
     announcements,
-  } from "../data/facility";
+  } from "../../data/facility";
   
   function InfoCard({ icon: Icon, title, children }) {
     return (
