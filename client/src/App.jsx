@@ -17,6 +17,10 @@ import ResidentStations from "./features/stations/ResidentStations";
 import StaffStations from "./features/stations/StaffStations";
 import StaffDashboard from "./features/staff/StaffDashboard";
 
+import ResidentAttendance from "./features/attendance/ResidentAttendance";
+import StaffAttendance from "./features/attendance/StaffAttendance";
+import ResidentBadge from "./features/credentials/ResidentBadge";
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -25,6 +29,8 @@ export default function App() {
           <Route path="/" element={<Dashboard />} />
           <Route path="/menu" element={<Cafeteria />} />
           <Route path="/schedule" element={<Schedule />} />
+          <Route path="/attendance" element={<ResidentAttendance />} />
+          <Route path="/my-badge" element={<ResidentBadge />} />
           <Route 
             path="/stations"
             element={<ResidentStations />}
@@ -33,6 +39,7 @@ export default function App() {
 
         <Route path="/staff" element={<StaffLayout />}>
           <Route index element={<StaffDashboard />} />
+          <Route path="attendance" element={<StaffAttendance />} />
           <Route
             path="stations"
             element={<StaffStations />}

@@ -14,7 +14,8 @@ const modules = [
     title: "Resident Attendance",
     description: "Monitor check-in and check-out status.",
     icon: Users,
-    active: false,
+    path: "/staff/attendance",
+    active: true,
   },
   {
     title: "Shuttle Scheduling",

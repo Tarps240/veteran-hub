@@ -1,5 +1,6 @@
 
 import { NavLink, Outlet } from "react-router-dom";
+import { LogIn, IdCard } from "lucide-react";
 
 import {
   House,
@@ -16,6 +17,8 @@ const links = [
   { label: "Schedule", path: "/schedule", icon: ClipboardCheck },
   { label: "Stations", path: "/stations", icon: CalendarCheck },
   { label: "Alerts", path: "/notifications", icon: Bell },
+  { label: "In/Out", path: "/attendance", icon: LogIn },
+  { label: "My ID", path: "/my-badge", icon: IdCard },
 ];
 
 function Navigation({ mobile = false }) {

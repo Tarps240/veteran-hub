@@ -1,5 +1,6 @@
 
 import { NavLink, Outlet } from "react-router-dom";
+import { Users } from "lucide-react";
 
 import {
   LayoutDashboard,
@@ -41,6 +42,11 @@ export default function StaffLayout() {
             >
               <CalendarCheck size={18} />
               Stations
+            </NavLink>
+
+            <NavLink to="/staff/attendance" className={linkClass}>
+              <Users size={18} />
+              Attendance
             </NavLink>
 
             <NavLink to="/" className={linkClass}>
