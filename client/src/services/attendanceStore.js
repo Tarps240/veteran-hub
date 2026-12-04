@@ -25,13 +25,32 @@ function initialData() {
 export function getAttendanceData() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
+
     if (saved) {
       const parsed = JSON.parse(saved);
+
       if (
         Array.isArray(parsed.residents) &&
         Array.isArray(parsed.events)
       ) {
-        return parsed;
+        // Keep the current demo roster while preserving attendance history.
+        const updated = {
+          ...parsed,
+          residents: initialResidents,
+        };
+
+        // Save the corrected roster without deleting existing events.
+        if (
+          JSON.stringify(parsed.residents) !==
+          JSON.stringify(initialResidents)
+        ) {
+          localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(updated)
+          );
+        }
+
+        return updated;
       }
     }
   } catch (error) {

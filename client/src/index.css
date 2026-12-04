@@ -1,5 +1,10 @@
+
 @import "tailwindcss";
 
+/* Enable class-based dark mode for Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Veteran Hub brand colors */
 @theme {
   --color-navy: #142b40;
   --color-navy-light: #23465f;
@@ -8,10 +13,28 @@
   --font-sans: "Roboto", sans-serif;
 }
 
+/* Default light theme */
+:root {
+  color-scheme: light;
+}
+
+/* Dark theme */
+html.dark {
+  color-scheme: dark;
+}
+
+/* Global application styling */
 body {
   margin: 0;
   min-width: 320px;
-  background: var(--color-background);
+  min-height: 100vh;
+  background-color: var(--color-background);
   color: var(--color-navy);
   font-family: var(--font-sans);
+}
+
+/* Dark mode global styling */
+html.dark body {
+  background-color: #020617;
+  color: #f1f5f9;
 }
